@@ -17,7 +17,7 @@
 </head>
 <body>
 <h1>Ktav Privacy Policy</h1>
-<p class="meta">Last updated: 28 November 2026</p>
+<p class="meta">Last updated: 8 December 2026</p>
 
 <p>Ktav is an iPhone app that helps you recognise and learn about artworks by photographing them, and lets you draw and get feedback on your own drawings. This policy explains what information the app and its servers process, why, and what choices you have. The app is operated by Marat Grigoryan ("we", "us"). Contact: <a href="mailto:ktav.support@gmail.com">ktav.support@gmail.com</a>.</p>
 
@@ -26,6 +26,7 @@
   <li>No account, no sign-up, no email or name is collected by the app.</li>
   <li>No advertising, no tracking across other apps or websites, no analytics or crash-reporting SDK.</li>
   <li>The photos and drawings you submit are processed to give you a result and are not saved on our server's disk.</li>
+  <li>Before the app sends your first photo or drawing to be analysed, it asks for your consent. You can read the explanation again or withdraw your consent in Settings.</li>
   <li>Your saved scans and drawings stay on your device.</li>
 </ul>
 
@@ -55,7 +56,27 @@
   <tr>
     <td><b>Narration text</b> (the artwork description you ask the app to read aloud; Premium)</td>
     <td>To produce spoken audio.</td>
-    <td>Microsoft Azure Speech converts the text to audio. The audio is cached on our server so it is not generated twice.</td>
+    <td>With a cloud voice, Microsoft Azure Speech converts the text to audio, and the audio is cached on our server so it is not generated twice. With an iPhone voice, the audio is made on your device.</td>
+  </tr>
+  <tr>
+    <td><b>Which narrations you started this month</b> (Premium; short codes computed from the text, not the text itself)</td>
+    <td>To keep narration within your subscription's monthly allowance.</td>
+    <td>Our server, linked only to your random install ID. Earlier months are deleted.</td>
+  </tr>
+  <tr>
+    <td><b>Which Browse artworks you read in full, and which artworks your scans recognised</b> (an artwork identifier and the date; not your photos and nothing else about you)</td>
+    <td>To apply the free daily limit for full descriptions, and so that switching the language of an artwork you already have doesn't use it again.</td>
+    <td>Our server, linked only to your random install ID. Kept until you ask us to delete it.</td>
+  </tr>
+  <tr>
+    <td><b>The text of a result you switch to another language</b> (only for a result the app could not match to a known artwork; never the photo)</td>
+    <td>To translate it into the language you chose.</td>
+    <td>Our server, which sends the text to Anthropic for translation. It is kept briefly in the server's memory and not written to disk.</td>
+  </tr>
+  <tr>
+    <td><b>How many times a day you switch the language of a description</b> (a number only)</td>
+    <td>To apply the daily limit for language switches.</td>
+    <td>Our server, linked only to your random install ID. Deleted after two days.</td>
   </tr>
   <tr>
     <td><b>Artwork identifiers</b> (not your photos)</td>
@@ -72,7 +93,10 @@
 <p>Our own server logs record technical events (time, request type, result, model used, size and cost counters). They do not contain your photos, drawings, prompts or install ID.</p>
 
 <h2>What stays on your device</h2>
-<p>Your saved scans, drawings and settings are stored on your device. Deleting the app removes them. Photos from your library are only read when you pick one; the app uses the system photo picker.</p>
+<p>Your saved scans, drawings and settings are stored on your device. Deleting the app removes them. Photos from your library are only read when you pick one; the app uses the system photo picker. Your choices (app and content language, appearance, voice, whether you have seen the introduction, your AI consent) are also stored on your device.</p>
+
+<h2>Your consent for AI analysis</h2>
+<p>Ktav uses AI (Anthropic's Claude) to recognise artworks and to comment on your drawings. Before the app sends your first photo or drawing, it explains what is sent and asks for your consent. Without it, nothing is sent: you can still browse artworks, read the Artwork of the Day, listen with Premium and use your Collection. Your answer is stored only on your device. You can read the explanation again or withdraw your consent at any time in Settings → AI and your photos; the app then asks again before the next scan or drawing analysis. If what is sent or who receives it changes, the app also asks again. Withdrawing doesn't undo processing that already happened.</p>
 
 <h2>Third-party services</h2>
 <p>These providers process data on our behalf or as described above and have their own privacy policies and terms:</p>
@@ -90,11 +114,14 @@
 <ul>
   <li>Photos and drawings: not stored by us beyond the moment of processing. Retention by the providers above is governed by their own terms.</li>
   <li>Install and quota records, entitlement status and device-integrity keys: kept while needed to run quotas, subscriptions and abuse prevention, linked only to the random install ID.</li>
-  <li>Narration audio cache and artwork facts cache: kept for a limited time to save cost and speed up the app.</li>
+  <li>Which Browse artworks you read in full and which artworks your scans recognised: artwork identifiers only, no photos and nothing else about you. Kept so these artworks stay available to you, until you ask us to delete them.</li>
+  <li>The daily count of language switches: two days.</li>
+  <li>Narration records: the current month only.</li>
+  <li>Narration audio and artwork descriptions: these are the same for every user and are not linked to you. We keep them as long as they are useful, so they don't have to be made again.</li>
 </ul>
 
 <h2>Your choices and rights</h2>
-<p>Depending on where you live, you may have the right to ask what we hold about you, to correct or delete it, or to object to processing. Because we do not know who you are, we can only act on records tied to your install ID; please write to <a href="mailto:ktav.support@gmail.com">ktav.support@gmail.com</a> and we will help as far as we can. You can stop all processing at any time by not submitting photos and by deleting the app. You can manage or cancel your subscription in your Apple ID settings.</p>
+<p>Depending on where you live, you may have the right to ask what we hold about you, to correct or delete it, or to object to processing. Because we do not know who you are, we can only act on records tied to your install ID. You can find your install ID in the app under Settings → About, and copy it into your email. Please write to <a href="mailto:ktav.support@gmail.com">ktav.support@gmail.com</a> and we will help as far as we can. You can stop all processing at any time by not submitting photos and by deleting the app. You can manage or cancel your subscription in your Apple ID settings.</p>
 
 <h2>Children</h2>
 <p>Ktav is not directed at children under 13 and we do not knowingly collect information from them.</p>
