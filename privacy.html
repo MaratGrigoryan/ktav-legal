@@ -64,6 +64,11 @@
     <td>Our server, linked only to your random install ID. Earlier months are deleted.</td>
   </tr>
   <tr>
+    <td><b>How many drawing analyses you used this month</b> (Premium; a number only)</td>
+    <td>To keep drawing analysis within your subscription's monthly allowance.</td>
+    <td>Our server, linked only to your random install ID. Earlier months are deleted.</td>
+  </tr>
+  <tr>
     <td><b>Which Browse artworks you read in full, and which artworks your scans recognised</b> (an artwork identifier and the date; not your photos and nothing else about you)</td>
     <td>To apply the free daily limit for full descriptions, and so that switching the language of an artwork you already have doesn't use it again.</td>
     <td>Our server, linked only to your random install ID. Kept until you ask us to delete it.</td>
@@ -84,6 +89,11 @@
     <td>Wikidata, Wikipedia and The Metropolitan Museum of Art open API.</td>
   </tr>
   <tr>
+    <td><b>Artwork images</b> (the picture of an artwork you open)</td>
+    <td>To show the picture of an artwork.</td>
+    <td>The app loads it directly from Wikimedia Commons or The Metropolitan Museum of Art, which receive your device's usual connection data (such as your IP address).</td>
+  </tr>
+  <tr>
     <td><b>Technical data</b> (language setting, app version and environment, and the usual connection data such as IP address)</td>
     <td>To return the right language, keep the service running and apply rate limits.</td>
     <td>Our server and hosting provider. We use IP addresses only temporarily in memory to limit abuse and do not store them in our database. Our hosting provider may keep standard infrastructure logs.</td>
@@ -91,6 +101,7 @@
 </table>
 
 <p>Our own server logs record technical events (time, request type, result, model used, size and cost counters). They do not contain your photos, drawings, prompts or install ID.</p>
+<p>We also keep usage and subscription logs that hold counters only: the time, request type, model used, token, cost and response-time counters, any error code and the language; for subscriptions, whether Premium is active, whether it was a test (sandbox) purchase, the product and the store. They contain no install ID and no IP address. Our hosting provider, Railway, also keeps a line for each request to our server (method, path, which can include an artwork identifier, status and duration).</p>
 
 <h2>What stays on your device</h2>
 <p>Your saved scans, drawings and settings are stored on your device. Deleting the app removes them. Photos from your library are only read when you pick one; the app uses the system photo picker. Your choices (app and content language, appearance, voice, whether you have seen the introduction, your AI consent) are also stored on your device.</p>
@@ -116,7 +127,8 @@
   <li>Install and quota records, entitlement status and device-integrity keys: kept while needed to run quotas, subscriptions and abuse prevention, linked only to the random install ID.</li>
   <li>Which Browse artworks you read in full and which artworks your scans recognised: artwork identifiers only, no photos and nothing else about you. Kept so these artworks stay available to you, until you ask us to delete them.</li>
   <li>The daily count of language switches: two days.</li>
-  <li>Narration records: the current month only.</li>
+  <li>Narration records and the count of drawing analyses Premium subscribers used: the current month only.</li>
+  <li>Usage and subscription logs (counters only, no install ID or IP address): kept for cost accounting and troubleshooting, without a fixed deletion period. Request log lines at our hosting provider: as long as its own retention allows.</li>
   <li>Narration audio and artwork descriptions: these are the same for every user and are not linked to you. We keep them as long as they are useful, so they don't have to be made again.</li>
 </ul>
 
